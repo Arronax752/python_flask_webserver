@@ -7,6 +7,9 @@
 ## About The Project
 This open-source project demonstrates how to connect front-end applications—specifically an Android app built with Kotlin and a standard HTML/JS website—to a Python backend. It is designed to help beginners understand how backend REST APIs work, how to handle different types of HTTP requests, and how to process and save data on a server.
 
+<img width="1352" height="768" alt="WebServer_Flask" src="https://github.com/user-attachments/assets/6b8ff929-af03-47ea-9db0-415443bcb8f2" />
+
+
 ---
 ### Web Interface
 <img width="1920" height="928" alt="expressPCPCPC" src="https://github.com/user-attachments/assets/97a08e7f-1fa6-41b8-99a3-ec17440cb9b0" />
@@ -63,6 +66,9 @@ The Flask backend exposes the following REST endpoints:
 * **Description:** Securely saves an uploaded image file from the mobile app to the `/images` directory.
 
 # Output Directory
+``` /home/aleznaor/feedback.txt ```
+
+<img width="532" height="218" alt="Feedback" src="https://github.com/user-attachments/assets/6fe1ac80-e290-4cfb-8ac7-fdefab44163d" />
 
 
 ## Setup & Installation
