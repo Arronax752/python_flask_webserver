@@ -41,7 +41,7 @@ OR visit this link to see it working [Express Yourself](https://https://aleznaor
 
 The Flask backend exposes the following REST endpoints:
 
-### 1. Web Feedback
+### 1. Web Feedback 
 * **URL:** `/websiterate`
 * **Method:** `POST`
 * **Payload:** JSON (`{ "name": "User", "rating": 5 }`)
