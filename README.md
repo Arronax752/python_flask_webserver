@@ -81,10 +81,10 @@ The Flask backend exposes the following REST endpoints:
 ### Running the Backend Locally
 1. Clone the repository:
    ```
-   git clone https://github.com/Xhaolean/python_flask_webserver.git
+   git clone https://github.com/K3plyr/python_flask_webserver.git
 2. Navigate to the project directory:
    ```
-   cd Xhaolean/python_flask_webserver
+   cd K3plyr/python_flask_webserver
 3. Install Dependencies 
    ```
    pip install Flask Flask-Cors pytz Werkzeug
